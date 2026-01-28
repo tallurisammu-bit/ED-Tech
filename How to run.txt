@@ -1,0 +1,14 @@
+create a virtual environment in cmd terminal:
+python -m venv venv
+
+Activate the virtual environment in cmd terminal:
+venv\Scripts\activate
+
+install all the requirements:
+pip install -r requirements.txt
+
+Run the api file in the same terminal:
+uvicorn api:app --reload
+
+Run streamlit interface:
+streamlit run str.py
